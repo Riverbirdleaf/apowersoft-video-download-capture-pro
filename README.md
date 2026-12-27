@@ -62,3 +62,4 @@ Set one dedicated output folder on your first launch and never change it. Everyt
 Apowersoft Video Download Capture Pro is a product of Apowersoft. All trademarks belong to their respective owners. Capture behavior and available formats depend on the source material and the version you have installed.
 
 <!-- m:7cebf19575 -->
+
